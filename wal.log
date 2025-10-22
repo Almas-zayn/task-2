@@ -1,0 +1,10 @@
+INSERT name Alice
+INSERT city Hyderabad
+DELETE city
+INSERT age 25
+INSERT name Alice
+INSERT city Hyderabad
+DELETE city
+INSERT age 25
+INSERT 123 hyd
+INSERT age 56
